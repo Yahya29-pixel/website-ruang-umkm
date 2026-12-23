@@ -1,0 +1,6 @@
+{
+  "name": "Ruang UMKM",
+  "description": "Platform solusi digital untuk membantu pelaku UMKM dan entrepreneur mengembangkan bisnis melalui pembuatan website, kelas Video AI, kelas Meta Ads, dan aplikasi Cuan Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
