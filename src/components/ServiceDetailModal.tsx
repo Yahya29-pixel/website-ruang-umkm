@@ -50,7 +50,9 @@ export function ServiceDetailModal({ service, onClose }: ServiceDetailModalProps
                 src={service.image}
                 alt={service.imageAlt}
                 containerClassName="aspect-[16/9] w-full bg-[#EFECE0]"
-                className="w-full h-full object-cover"
+                className={`w-full h-full object-cover ${
+                  service.id === 'cuan-tracker' ? 'object-[50%_46%]' : 'object-center'
+                }`}
               />
               <button
                 type="button"

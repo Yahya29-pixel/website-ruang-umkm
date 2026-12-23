@@ -58,7 +58,9 @@ export function ServicesSection({ onSelectService }: ServicesSectionProps) {
                       src={service.image}
                       alt={service.imageAlt}
                       containerClassName="aspect-[16/10] w-full"
-                      className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                      className={`w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04] ${
+                        service.id === 'cuan-tracker' ? 'object-[50%_46%]' : 'object-center'
+                      }`}
                     />
                   </div>
 

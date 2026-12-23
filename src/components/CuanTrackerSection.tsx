@@ -95,19 +95,16 @@ export function CuanTrackerSection() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7, ease: BRAND_EASE }}
-              className="space-y-3"
+              className="w-full max-w-[520px] mx-auto lg:ml-auto lg:mr-0"
             >
-              <div className="rounded-[28px] overflow-hidden border border-white/12 shadow-[0_32px_70px_rgba(0,0,0,0.28)] bg-[#054432]">
+              <div className="rounded-[28px] overflow-hidden border border-white/15 shadow-[0_32px_70px_rgba(0,0,0,0.28)] bg-[#054432]">
                 <ImageWithFallback
                   src={IMAGES.cuanTracker}
-                  alt="Ilustrasi konsep tampilan aplikasi Cuan Tracker pada perangkat laptop dan smartphone"
-                  containerClassName="aspect-[4/3] w-full"
+                  alt="Tampilan aplikasi Cuan Tracker pada perangkat laptop dan smartphone"
+                  containerClassName="aspect-[1221/1288] w-full"
                   className="w-full h-full object-cover"
                 />
               </div>
-              <figcaption className="text-xs text-white/65 text-center sm:text-right px-1">
-                Ilustrasi konsep tampilan aplikasi · Bukan tangkapan layar produksi
-              </figcaption>
             </motion.figure>
           </div>
         </div>

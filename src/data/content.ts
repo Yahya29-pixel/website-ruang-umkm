@@ -36,7 +36,7 @@ export const IMAGES = {
   websiteDev: '/src/assets/images/service_web_dev_1798017584326.jpg',
   aiVideo: '/src/assets/images/service_ai_video_1798017583078.jpg',
   metaAds: '/src/assets/images/service_meta_ads_1798017585691.jpg',
-  cuanTracker: '/src/assets/images/product_cuan_tracker_1798017581372.jpg',
+  cuanTracker: '/assets/aistudio/image_e443aeb9.png',
   learningDesk: '/src/assets/images/learning_creative_desk_1798017585323.jpg',
 };
 
@@ -413,7 +413,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
     id: 'fatrian',
     number: '04',
-    name: 'CEO, NIRA (PT Energi Jaya Inovasi)',
+    name: 'CEO, NIRA',
     type: 'Personal Website Konsultan',
     category: 'Personal Brand',
     displayUrl: 'website-fatrian-316x.vercel.app',
@@ -423,7 +423,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     accentBg: 'bg-[#054432]',
     accentText: 'text-[#F9F8F1]',
     monogram: 'NR',
-    coverImage: '/assets/aistudio/image_2c321322.png',
+    coverImage: '/assets/aistudio/image_d2b1bc34.png',
   },
   {
     id: 'samara-travel',
